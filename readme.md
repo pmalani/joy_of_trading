@@ -35,16 +35,30 @@
 - Trading of existing security
 
 #### Exchange
-- On established exchanges like NYSE, NASDAQ, etc.
+- On established exchanges like
+  - New York Stock Exchange (NYSE)
+  - National Association of Securities Dealers Automated Quotations (NASDAQ)
+  - Better Alternative Trading System (BATS)
+- Why would a company list on a particular exchange (choose NYSE over NASDAQ)?
+  - Prestige
+  - Price
+- Why would a company move their listing from one exchange to another (move to NASDAQ from NYSE)?
+  - Example: GM moved from NYSE to NASDAQ
+  - To be more like a tech company
+  - To be part of QQQ (NASDAQ 100)
 - Or, Over The Counter (OTC)
 
 ##### Market Order
 - The market marker is offering lower bid to buy
+  - National Best Offer (NBO) is the lowest price across trading venues
 - The same market marker is offering higher ask to sell
+  - National Best Bid (NBB) is the highest price across trading venues
 - The market maker makes money on the bid-ask spread
 - The market makers compete on (narrowing) bid-ask spread
+- National Best Bid and Offer (NBBO) is the highest bid and lowest offer across trading venues
+  - Part of Securities and Exchange Commission (SEC)'s Regulation National Market System (NMS)
 - The market (orders) are immediately executed at the market prices
-- Examples: Citadel, Jane Street, etc.
+- Examples: Citadel, Virtu, etc.
 
 ##### Limit Order
 - Buyers submit limit orders (at lower prices)
@@ -55,8 +69,30 @@
 - Typically, pro rata the quantity (if insufficient)
 
 ##### Adverse Selection
+- If the other party is better informed and can
+  - Buy before price goes up
+  - Sell before price goes down
+- The market maker faces adverse selection
+- But, not from (uninformed, random) retail investors
 
 ##### Payment For Order Flow (PFOF)
+- Retail investors trade via brokers
+- The trades are free! (0!)
+  - Put your agent swarm to work!
+- Brokers can execute orders
+  - Internally (avoid exchange fee!)
+  - Forward to market makers (a.k.a. wholesaler)
+  - On (public) exchanges
+- But, the brokers can still make money by sending to market makers
+- The market makers pay for this order flow 
+- E.g. the market maker can keep 80% (of bid-ask spread) and give 20% to broker as PFOF
+- The market maker doesn't face adverse selection
+- The retails can get better execution than NBBO
+  - The bid-ask spread is going to be much better (narrower) than on exchanges
+
+#### Dark Pools
+
+#### Securities Lending
 
 #### Request for Quote (RFQ) / Request for Proposal (RFP)
 - The market isn't deep or liquid enough for market or limit orders
@@ -69,6 +105,8 @@
 - Axes are (discount) offers (by banks) for security
 - Run are prices offered (by banks) for security
 
+#### Exchange (Basket)
+
 ## Trading Strategies
 
 ### Carry Trade
@@ -80,3 +118,5 @@
 ## References
 - [Spotify's Non-IPO Really Is Novel](https://www.bloomberg.com/opinion/articles/2018-01-04/spotify-s-non-ipo-really-is-novel)
 - [Dorm-Room Hedge Fund Had Its Own Values](https://www.bloomberg.com/opinion/articles/2019-10-01/dorm-room-hedge-fund-had-its-own-values)
+- [Musk’s Mars Merger Pay](https://www.bloomberg.com/opinion/newsletters/2026-10-27/musk-s-mars-merger-pay)
+- [People Are Worried About Payment for Order Flow](https://www.bloomberg.com/opinion/articles/2021-02-05/robinhood-gamestop-saga-pressures-payment-for-order-flow)
