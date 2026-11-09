@@ -7,14 +7,28 @@
 - Initial Public Offering (IPO) for stocks
 - Bonds, loans offered by (syndicate of) banks
 
-#### Auction
+#### (English) Auction
 - Like eBay
 - Participants submit bids
-- Price is determined by the highest bid
-- Example: Google IPO
+- Price is determined by criteria such as: 
+  - The highest bid
+  - Most shares to trade 
+    - Opening auction on an exchange
+      - Happens every day for (all) securities at market open
+    - **Direct Listing**
+      - A type of IPO (listing for first time on the market) 
+      - Examples: Spotify, Slack
+    - Traditional IPO
+      - Bankers (a.k.a. underwriters) go to investors and ask them how many shares at what prices
+      - Bankers figure out what price will clear the market 
+      - **IPO Pop**
+        - The end of day (EOD) price typically (20%) higher than IPO price
+        - Generates excitement
+        - May make sellers (e.g. venture capitalists (VCs)) selling at the IPO price unhappy
 
-##### Reverse Auction
-- The lowest bid wins
+##### Dutch Auction
+- Start high asking price, and gradually lower the price
+- Example: Google IPO
 - Example: US treasury auctions for bills, notes, bonds
 
 ### Secondary 
@@ -22,7 +36,7 @@
 
 #### Exchange
 - On established exchanges like NYSE, NASDAQ, etc.
-- Or, Over the counter (OTC)
+- Or, Over The Counter (OTC)
 
 ##### Market Order
 - The market marker is offering lower bid to buy
@@ -64,3 +78,5 @@
 ### Arbitrage
 
 ## References
+- [Spotify's Non-IPO Really Is Novel](https://www.bloomberg.com/opinion/articles/2018-01-04/spotify-s-non-ipo-really-is-novel)
+- [Dorm-Room Hedge Fund Had Its Own Values](https://www.bloomberg.com/opinion/articles/2019-10-01/dorm-room-hedge-fund-had-its-own-values)
