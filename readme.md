@@ -37,8 +37,8 @@
 - Sellers submit limit orders (at higher prices)
 - The market maker typically maintains a limit order book (LOB) for each security
 - As the prices move, the orders are matched and executed
-- Typically, in first in first out (FIFO), if the price is the same
-- Typically, pro-rata the quantity (if insufficient)
+- Typically, first in out (FIFO), if the price is the same
+- Typically, pro rata the quantity (if insufficient)
 
 #### Request for Quote (RFQ) / Request for Proposal (RFP)
 - The market isn't deep or liquid enough for market or limit orders
