@@ -40,6 +40,10 @@
 - Typically, first in out (FIFO), if the price is the same
 - Typically, pro rata the quantity (if insufficient)
 
+##### Adverse Selection
+
+##### Payment For Order Flow (PFOF)
+
 #### Request for Quote (RFQ) / Request for Proposal (RFP)
 - The market isn't deep or liquid enough for market or limit orders
 - For some securities, like bonds, get traded with RFQ
@@ -58,3 +62,5 @@
 ### Basis Trade
 
 ### Arbitrage
+
+## References
