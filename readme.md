@@ -90,10 +90,6 @@
 - The retails can get better execution than NBBO
   - The bid-ask spread is going to be much better (narrower) than on exchanges
 
-#### Dark Pools
-
-#### Securities Lending
-
 #### Request for Quote (RFQ) / Request for Proposal (RFP)
 - The market isn't deep or liquid enough for market or limit orders
 - For some securities, like bonds, get traded with RFQ
@@ -105,7 +101,13 @@
 - Axes are (discount) offers (by banks) for security
 - Run are prices offered (by banks) for security
 
+#### Dark Pools
+
+#### Securities Lending
+
 #### Exchange (Basket)
+
+#### High Frequency Trading (HFT)
 
 ## Trading Strategies
 
@@ -115,8 +117,28 @@
 
 ### Arbitrage
 
+### Option Trading Strategies
+
+## Transaction Cost Analysis (TCA)
+
+### Time Weighted
+
+### Volume Weighted
+
+## Transaction Types
+
+### Buy (B) / Sell (S)
+
+### With Open (O) / Close (C)
+
+### Buy To Open (B2O) - Sell To Close (S2C)
+
+### Sell To Open (S20) - Buy To Close (B2C)
+
 ## References
 - [Spotify's Non-IPO Really Is Novel](https://www.bloomberg.com/opinion/articles/2018-01-04/spotify-s-non-ipo-really-is-novel)
 - [Dorm-Room Hedge Fund Had Its Own Values](https://www.bloomberg.com/opinion/articles/2019-10-01/dorm-room-hedge-fund-had-its-own-values)
 - [Musk’s Mars Merger Pay](https://www.bloomberg.com/opinion/newsletters/2026-10-27/musk-s-mars-merger-pay)
 - [People Are Worried About Payment for Order Flow](https://www.bloomberg.com/opinion/articles/2021-02-05/robinhood-gamestop-saga-pressures-payment-for-order-flow)
+- [Dark Pool Sold Some Order Flow](https://www.bloomberg.com/news/newsletters/2021-09-23/money-stuff-dark-pool-sold-some-order-flow)
+- [Flash Boys](https://www.amazon.com/dp/1442370270)
