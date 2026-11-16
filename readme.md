@@ -1,13 +1,24 @@
 # Joy of Trading
 
-## Trading Forms
+## Trading Securities
+- New and existing issues are traded
 
 ### Primary
 - New issues
 - Initial Public Offering (IPO) for stocks
 - Bonds, loans offered by (syndicate of) banks
+- The new (e.g. treasury bond) issues are **on-the-runs**
+- On-the-runs securities are traded at a premium
 
-#### (English) Auction
+### Secondary 
+- Trading of existing security
+- As soon there is new (e.g. treasury bond) issue, the existing ones becomes **off-the-runs**
+- Liquidity decreases as the issue becomes more off-the-runs
+
+## Trading Forms
+- Securities are traded in many different ways and forms
+
+### (English) Auction
 - Like eBay
 - Participants submit bids
 - Price is determined by criteria such as: 
@@ -26,15 +37,12 @@
         - Generates excitement
         - May make sellers (e.g. venture capitalists (VCs)) selling at the IPO price unhappy
 
-##### Dutch Auction
+### Dutch Auction
 - Start high asking price, and gradually lower the price
 - Example: Google IPO
 - Example: US treasury auctions for bills, notes, bonds
 
-### Secondary 
-- Trading of existing security
-
-#### Exchange
+### Exchange
 - On established exchanges like
   - New York Stock Exchange (NYSE)
   - National Association of Securities Dealers Automated Quotations (NASDAQ)
@@ -46,24 +54,28 @@
   - Example: GM moved from NYSE to NASDAQ
   - To be more like a tech company
   - To be part of QQQ (NASDAQ 100)
-- Or, Over The Counter (OTC)
+- A security may get de-listed
+  - E.g. price falls below a certain threshold (e.g. $1)
+  - The company may do a reverse split to try to remain on the exchange
+  - Or, start trading Over The Counter (OTC)
+- Exchanges make money by charging a fee for each trade
 
 ##### Market Order
-- The market marker is offering lower bid to buy
+- The market marker is offering lower **bid** to **buy**
   - National Best Offer (NBO) is the lowest price across trading venues
-- The same market marker is offering higher ask to sell
+- The same market marker is offering higher **ask** to **sell**
   - National Best Bid (NBB) is the highest price across trading venues
-- The market maker makes money on the bid-ask spread
+- The market maker makes money on the **bid-ask spread**
 - The market makers compete on (narrowing) bid-ask spread
 - National Best Bid and Offer (NBBO) is the highest bid and lowest offer across trading venues
   - Part of Securities and Exchange Commission (SEC)'s Regulation National Market System (NMS)
 - The market (orders) are immediately executed at the market prices
-- Examples: Citadel, Virtu, etc.
+- Examples of market markers: Citadel, Virtu, etc.
 
 ##### Limit Order
 - Buyers submit limit orders (at lower prices)
 - Sellers submit limit orders (at higher prices)
-- The market maker typically maintains a limit order book (LOB) for each security
+- The market maker typically maintains a **limit order book** (LOB) for each security
 - As the prices move, the orders are matched and executed
 - Typically, first in out (FIFO), if the price is the same
 - Typically, pro rata the quantity (if insufficient)
@@ -81,7 +93,7 @@
   - Put your agent swarm to work!
 - Brokers can execute orders
   - Internally (avoid exchange fee!)
-  - Forward to market makers (a.k.a. wholesaler)
+  - Forward to market makers (a.k.a. **wholesaler**)
   - On (public) exchanges
 - But, the brokers can still make money by sending to market makers
 - The market makers pay for this order flow 
@@ -99,7 +111,8 @@
 #### Axes & Runs
 - Offers to buy (or sell) securities periodically (with some frequency)
 - Axes are (discount) offers (by banks) for security
-- Run are prices offered (by banks) for security
+  - An axe to grind
+- Runs are prices offered (by banks) for security
 
 #### Dark Pools
 
