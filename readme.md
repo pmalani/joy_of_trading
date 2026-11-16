@@ -115,6 +115,33 @@
 - Runs are prices offered (by banks) for security
 
 #### Dark Pools
+- Large (institutional) orders can move the markets
+  - One option is to slice (the order) into small pieces
+  - Another option is Dark Pools
+- Dark pools allow (institutional) trades to trade anonymously
+- The prices are reflected on the exchange after the fact 
+- Examples: Liquidnet, ITG POSIT, etc.
+
+#### Front Running
+- If you know a big buy order is coming
+- You can buy before the big order
+  - Or, use call-options!
+- Jack up the price
+- Sell to the big order, making a (handsome) profit!
+- To combat front running use creative and adaptive **ex-ante** (before the trade) strategies
+
+##### Time Weighted Average Price (TWAP)
+- Split the trade into small pieces and trade at intervals
+
+#### Volume Weighted Average Price (VWAP)
+- Split the trade into small pieces based on (predicted or observed) volume (distribution)
+
+#### Transaction Cost Analysis (TCA)
+- The goal to TCA is to measure the slippage (execution performance)
+  - Use TWAP, VWAP to do TCA
+  - Regardless of the execution strategy 
+- During the execution-window
+- Or, **Ex-post** (after the trade)
 
 #### Securities Lending
 
@@ -132,7 +159,6 @@
 
 ### Option Trading Strategies
 
-## Transaction Cost Analysis (TCA)
 
 ### Time Weighted
 
